@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Higiene Vocal</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 60px 40px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '🎤';
+            position: absolute;
+            font-size: 200px;
+            opacity: 0.1;
+            top: -30px;
+            right: -30px;
+            transform: rotate(-15deg);
+        }
+        
+        .header h1 {
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .content {
+            padding: 60px 40px;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .section-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .section-title h2 {
+            font-size: 2em;
+            color: #2d3748;
+            font-weight: 600;
+        }
+        
+        .intro-text {
+            background: linear-gradient(135deg, #f6f8fb 0%, #e9ecef 100%);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border-left: 5px solid #667eea;
+            line-height: 1.8;
+            color: #4a5568;
+        }
+        
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
+            border-color: #667eea;
+        }
+        
+        .card-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        .card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .card p {
+            color: #4a5568;
+            line-height: 1.7;
+            font-size: 0.95em;
+        }
+        
+        .card ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        
+        .card li {
+            color: #4a5568;
+            line-height: 1.7;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 0.95em;
+        }
+        
+        .card li:before {
+            content: "•";
+            color: #667eea;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .category-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            margin: 40px 0 25px 0;
+            font-size: 1.3em;
+            font-weight: 600;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #fff5f5 0%, #fed7d7 100%);
+            padding: 25px 30px;
+            border-radius: 20px;
+            margin: 25px 0;
+            border-left: 5px solid #fc8181;
+        }
+        
+        .highlight-box h3 {
+            color: #c53030;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .highlight-box p, .highlight-box ul {
+            color: #742a2a;
+            line-height: 1.7;
+        }
+        
+        .info-box {
+            background: linear-gradient(135deg, #e6fffa 0%, #b2f5ea 100%);
+            padding: 25px 30px;
+            border-radius: 20px;
+            margin: 25px 0;
+            border-left: 5px solid #38b2ac;
+        }
+        
+        .info-box h3 {
+            color: #234e52;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .info-box p {
+            color: #234e52;
+            line-height: 1.8;
+        }
+        
+        .exercise-grid {
+            display: grid;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .exercise-item {
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            padding: 18px 25px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-left: 4px solid #764ba2;
+            transition: all 0.3s ease;
+        }
+        
+        .exercise-item:hover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            transform: scale(1.02);
+        }
+        
+        .exercise-bullet {
+            font-size: 1.3em;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎤 Guía Completa de Higiene Vocal</h1>
+            <p>Recomendaciones profesionales para el cuidado y conservación de tu voz</p>
+        </div>
+        
+        <div class="content">
+            <div class="intro-text">
+                <strong>¡Tu voz es tu instrumento!</strong> A continuación encontrarás una guía completa y actualizada sobre el manejo y la conservación de tu voz. Es fundamental su práctica frecuente para crear patrones y hábitos saludables que te permitan minimizar los riesgos de patologías vocales y mantener una voz clara, fuerte y saludable.
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+                    <div class="section-number">1</div>
+                    <h2>Recomendaciones Específicas de Higiene Vocal</h2>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">💧</div>
+                        <h3>El Agua</h3>
+                        <p>Es muy importante beber al menos <strong>dos litros de agua al día</strong>. La forma correcta es a pequeños sorbos durante todo el día de manera constante.</p>
+                        <ul>
+                            <li>No es eficaz beber mucha agua en una sola ingesta</li>
+                            <li>Lo ideal es poco y muchas veces</li>
+                            <li>Mantiene la hidratación constante de las cuerdas vocales</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🌫️</div>
+                        <h3>Nebulizador</h3>
+                        <p>El uso del nebulizador es <strong>esencial</strong> y una forma de hidratación muy poderosa para la voz.</p>
+                        <ul>
+                            <li>Hidrata directamente las cuerdas vocales</li>
+                            <li>Evita exceso de mucosidad o sequedad</li>
+                            <li>Se rellena con suero fisiológico, no con agua</li>
+                            <li>Alternativa: vahos con agua hirviendo y sal</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🔥</div>
+                        <h3>El Reflujo</h3>
+                        <p>Es uno de los problemas más perjudiciales para la voz. Irrita las cuerdas vocales y afecta los tonos agudos.</p>
+                        <ul>
+                            <li>Debe ser certificado por un otorrinolaringólogo</li>
+                            <li>Evitar comidas picantes por la noche</li>
+                            <li>No comer copiosamente antes de dormir</li>
+                            <li>Dormir con la cabeza elevada</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🚫</div>
+                        <h3>Evitar el Carraspeo</h3>
+                        <p>El carraspeo o tos constante crean un estrés de impacto dañino para las cuerdas vocales.</p>
+                        <ul>
+                            <li>Las cuerdas vocales son golpeadas con intensidad</li>
+                            <li>Produce irritación inmediata</li>
+                            <li>Puede causar patologías vocales a largo plazo</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">📢</div>
+                        <h3>Obviar el Grito</h3>
+                        <p>El grito no entrenado produce un estrés de impacto elevado en las cuerdas vocales.</p>
+                        <ul>
+                            <li>Requiere técnica vocal profesional</li>
+                            <li>Sin entrenamiento, causa daño severo</li>
+                            <li>Busca proyección vocal saludable</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">☕</div>
+                        <h3>Cafeína, Teína, Taurina</h3>
+                        <p>Tensan las paredes de los vasos sanguíneos, impidiendo el paso del agua a los tejidos.</p>
+                        <ul>
+                            <li>Evitar té, café o bebidas energéticas</li>
+                            <li>Si consumes, bebe un vaso de agua después</li>
+                            <li>Limitar a una taza al día máximo</li>
+                            <li>Evitar bebidas gaseosas (favorecen reflujo)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🤫</div>
+                        <h3>El Susurro</h3>
+                        <p>Susurrar NO es hablar bajito. Implica estrés de impacto para las cuerdas vocales.</p>
+                        <ul>
+                            <li>Hablar bajito ≠ Susurrar</li>
+                            <li>Si quieres descansar tu voz, habla bajito</li>
+                            <li>Siempre evita el susurro</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">⏰</div>
+                        <h3>Alta Carga Vocal</h3>
+                        <p>Si tu trabajo requiere usar mucho la voz, debes realizar reposo relativo de la voz.</p>
+                        <ul>
+                            <li>Descansar cada cierto tiempo</li>
+                            <li>Ideal: 10-15 minutos por hora de actividad vocal</li>
+                            <li>Buscar estrategias de descanso vocal</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🔊</div>
+                        <h3>Ambientes Ruidosos</h3>
+                        <p>Nos hacen hablar a volumen elevado mientras nuestro feedback auditivo es infructífero.</p>
+                        <ul>
+                            <li>Evitar ambientes ruidosos cuando sea posible</li>
+                            <li>Usa amplificadores si es necesario</li>
+                            <li>Te escuchas y escuchas peor en ruido</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">😴</div>
+                        <h3>El Descanso</h3>
+                        <p>Es importante descansar al menos 7 u 8 horas al día.</p>
+                        <ul>
+                            <li>El agotamiento se refleja en la voz</li>
+                            <li>Se nota como fatiga vocal</li>
+                            <li>Evitar dormir mal largos períodos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🚬</div>
+                        <h3>Hábitos Tabáquicos</h3>
+                        <p>El humo del tabaco alcanza una temperatura muy alta que pasa por las cuerdas vocales.</p>
+                        <ul>
+                            <li>Componente cancerígeno probado</li>
+                            <li>Efecto de irritación constante</li>
+                            <li>Cada cigarro suma efectos nocivos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🌡️</div>
+                        <h3>Cambios de Temperatura</h3>
+                        <p>Evitar cambiar bruscamente de ambientes con temperaturas muy distintas.</p>
+                        <ul>
+                            <li>Causan inflamación laríngea</li>
+                            <li>Pueden provocar laringitis</li>
+                            <li>Resfriados y congestiones frecuentes</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🧊</div>
+                        <h3>Bebidas Frías o Calientes</h3>
+                        <p>No son malas por sí mismas. Lo perjudicial es el cambio brusco entre temperaturas.</p>
+                        <ul>
+                            <li>Evitar pasar de muy frío a muy caliente</li>
+                            <li>O viceversa en corto tiempo</li>
+                            <li>La temperatura moderada es ideal</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🍺</div>
+                        <h3>El Alcohol</h3>
+                        <p>El alcohol tiene un efecto diurético, favoreciendo la eliminación del agua del cuerpo.</p>
+                        <ul>
+                            <li>Elimina agua por los riñones</li>
+                            <li>Crea deshidratación general</li>
+                            <li>Evitar bebidas alcohólicas</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🌶️</div>
+                        <h3>El Picante</h3>
+                        <p>Evitar el picante en exceso, especialmente por la noche.</p>
+                        <ul>
+                            <li>Es favorecedor del reflujo gastroesofágico</li>
+                            <li>Irrita el sistema digestivo</li>
+                            <li>Afecta la calidad del sueño</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Tono, Postura y Aire</h3>
+                        <p>Tener una buena técnica vocal guiada por un logopeda es esencial.</p>
+                        <ul>
+                            <li>Hablar en tono e intensidad adecuados</li>
+                            <li>Mantener postura correcta</li>
+                            <li>Coordinación fonorespiratoria adecuada</li>
+                            <li>Buscar orientación profesional</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="info-box" style="margin-top: 40px;">
+                    <h3>💡 Importante Recordar</h3>
+                    <p style="margin-top: 15px;">
+                        Las pautas de higiene vocal y cuidados para la voz son <strong>indispensables</strong>. La terapia higiénica potenciará cualquier resultado positivo buscado a través del entrenamiento o la rehabilitación de cualquier problemática vocal. Es un "somos lo que comemos" para la voz que se convierte en un "más vale prevenir, para no lamentar". Dependerá de tu disciplina y constancia mantener la salud vocal aplicando estos cuidados una vez has sido informado por un profesional especializado.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+                    <div class="section-number">2</div>
+                    <h2>Relajación Muscular</h2>
+                </div>
+                
+                <div class="intro-text">
+                    La relajación muscular es un factor primordial en el manejo de tu voz. Se requieren patrones adecuados a nivel postural y muscular para evitar tensión, espasmos y dolor. El estrés, las malas posturas y el mal uso de tu voz facilitan la tensión muscular. <strong>Recuerda:</strong> la relajación te permitirá realizar todas tus actividades sin esfuerzo, sin gasto inadecuado de energía, lo que facilitará el movimiento de la báscula laríngea y la emisión de una voz clara y sin tensiones.
+                </div>
+                
+                <div class="category-header">😊 Relajación de Musculatura Facial</div>
+                
+                <div class="exercise-grid">
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Levantar y bajar las cejas repetidamente</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Picar el ojo alternativamente (derecho e izquierdo)</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Arrugar y aflojar la nariz</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Mover las alas de la nariz</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Inflar labio superior, inferior, mejilla derecha e izquierda independientemente</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Mover los labios hacia los lados</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Hacer círculos con los labios a la derecha y luego a la izquierda</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Abrir y cerrar la boca suavemente</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">◆</div>
+                        <div>Explotar cachetes</div>
+                    </div>
+                </div>
+                
+                <div class="category-header">🦒 Relajación de Cabeza y Cuello</div>
+                
+                <div class="exercise-grid">
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Colocar el mentón en el pecho y en 10 segundos llevar la cabeza atrás, devolver también en 10 tiempos</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Colocar mentón en el hombro derecho, llegar al izquierdo en 10 segundos y devolver</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Colocar cabeza adelante y balancear hacia el lado izquierdo y derecho</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Colocar cabeza atrás y balancear al lado izquierdo y derecho suavemente</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Llevar cabeza adelante y circular hacia el lado derecho en 20 segundos</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Llevar cabeza adelante y circular hacia el lado izquierdo en 20 segundos</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Hombros adelante-atrás</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Hombros haciendo círculos hacia adelante</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">●</div>
+                        <div>Hombros haciendo círculos hacia atrás</div>
+                    </div>
+                </div>
+                
+                <div class="category-header">💪 Relajación de Hombros</div>
+                
+                <div class="exercise-grid">
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">▸</div>
+                        <div>Elevar los hombros y sostener por un momento, luego dejarlos caer con fuerza varias veces</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">▸</div>
+                        <div>Realizar el ejercicio anterior con un hombro y luego con el otro varias veces</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">▸</div>
+                        <div>Llevar los hombros adelante y hacia atrás varias veces</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">▸</div>
+                        <div>Girar los hombros hacia adelante y hacia atrás varias veces</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">▸</div>
+                        <div>Hacer círculos alternando cada hombro independientemente</div>
+                    </div>
+                </div>
+                
+                <div class="category-header">😬 Relajación de Mandíbula</div>
+                
+                <div class="exercise-grid">
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">✦</div>
+                        <div>Masticar exageradamente como si estuviera comiendo un trozo de chicle grande</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">✦</div>
+                        <div>Abrir y cerrar la boca de manera exagerada varias veces</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">✦</div>
+                        <div>Abrir la boca varias veces manteniendo la lengua en el piso como si estuviera bostezando</div>
+                    </div>
+                    <div class="exercise-item">
+                        <div class="exercise-bullet">✦</div>
+                        <div>Con boca abierta llevar la mandíbula de lado a lado suavemente varias veces</div>
+                    </div>
+                </div>
+                
+                <div class="info-box" style="margin-top: 40px;">
+                    <h3>💡 Recuerda</h3>
+                    <p style="margin-top: 15px;">
+                        La práctica regular de estos ejercicios de relajación te ayudará a reducir la tensión muscular, mejorar tu postura y optimizar la producción vocal. Dedica al menos 10-15 minutos diarios a estos ejercicios para obtener mejores resultados y mantener una salud vocal óptima.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
